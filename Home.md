@@ -8,10 +8,12 @@
 3. 컨셉 문구
     - 특별한 계절, 맞춤 테마 여행! 단풍이 물드는 가을과 짜릿한 레저의 계절, 그 순간을 가장 잘 담아낸 여행 상품을 Orm Tour에서 제안합니다. 테마에 따라 다양하게 준비된 여행 상품을 통해 당신만의 특별한 여정을 경험해보세요.
 
+
 ## ✅ 기술 스택
 <img src="https://img.shields.io/badge/html5-%23E34F26.svg?&style=for-the-badge&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/css3-%231572B6.svg?&style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/javascript-%23F7DF1E.svg?&style=for-the-badge&logo=javascript&logoColor=black" /><br>
+<img src="https://img.shields.io/badge/javascript-%23F7DF1E.svg?&style=for-the-badge&logo=javascript&logoColor=black" />
+
 
 ## ✅ 협업
 <li><a href="https://github.com/ormcamp-fe-3rd/Orm-Tour/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99-%EB%AC%B8%EC%84%9C"> :blue_book: 팀 규칙 문서 </a></li>

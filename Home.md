@@ -1,6 +1,6 @@
 # Welcome to the Orm-Tour wiki!
 
-## :white_check_mark: 서비스 개요
+## ✅ 서비스 개요
 1. 서비스 컨셉: 맞춤 테마 여행 패키지 서비스
 2. 기획 의도
     - 여행의 트렌드가 단순한 관광에서 벗어나 특정 테마를 반영한 맞춤 여행으로 변화하고 있는 추세에 따라 <br> 여행을 원하는 사람들에게 각 시즌의 매력을 최대한 즐길 수 있도록 디자인된 패키지 여행을 제공합니다.
@@ -8,7 +8,7 @@
 3. 컨셉 문구
     - 특별한 계절, 맞춤 테마 여행! 단풍이 물드는 가을과 짜릿한 레저의 계절, 그 순간을 가장 잘 담아낸 여행 상품을 Orm Tour에서 제안합니다. 테마에 따라 다양하게 준비된 여행 상품을 통해 당신만의 특별한 여정을 경험해보세요.
 
-## :white_check_mark: 기술 스택
+## ✅ 기술 스택
 <img src="https://img.shields.io/badge/html5-%23E34F26.svg?&style=for-the-badge&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/css3-%231572B6.svg?&style=for-the-badge&logo=css3&logoColor=white" />
 <img src="https://img.shields.io/badge/javascript-%23F7DF1E.svg?&style=for-the-badge&logo=javascript&logoColor=black" />
